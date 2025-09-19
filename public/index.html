@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <!-- header section -->
+    <header>
+      <h2>Vetrivel Ravi</h2>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </header>
+
+    <section id="home">
+      <svg
+        id="hero"
+        viewBox="0 0 222 180"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <!-- Yellow blob background -->
+        <path
+          d="M11.2461 80.2788C37.2461 57.4788 37.4128 28.4455 34.2461 16.7788C97.7461 5.27882 146.746 -9.22118 199.246 7.77882C241.246 21.3788 213.079 102.112 193.746 140.779C194.246 142.279 188.046 150.079 159.246 169.279C130.446 188.479 106.913 177.279 98.7461 169.279C92.5794 156.279 74.6461 130.279 52.2461 130.279C24.2461 130.279 -21.2539 108.779 11.2461 80.2788Z"
+          fill="#FDC435"
+        />
+
+        <!-- Define clip path -->
+        <defs>
+          <clipPath id="blobClip">
+            <path
+              d="M11.2461 80.2788C37.2461 57.4788 37.4128 28.4455 34.2461 16.7788C97.7461 5.27882 146.746 -9.22118 199.246 7.77882C241.246 21.3788 213.079 102.112 193.746 140.779C194.246 142.279 188.046 150.079 159.246 169.279C130.446 188.479 106.913 177.279 98.7461 169.279C92.5794 156.279 74.6461 130.279 52.2461 130.279C24.2461 130.279 -21.2539 108.779 11.2461 80.2788Z"
+            />
+          </clipPath>
+        </defs>
+
+        <!-- Image clipped inside blob -->
+        <image
+          href="./assets/img/girl.png"
+          width="222"
+          height="180"
+          preserveAspectRatio="xMidYMid slice"
+          clip-path="url(#blobClip)"
+        />
+      </svg>
+
+      <h3>Fullstack Developer</h3>
+      <h1>
+        Hello, my name <br />
+        is Vetrivel Ravi
+      </h1>
+      <p>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Non
+        perferendis, nulla, ab rem illo delectus deserunt reiciendis quidem
+        autem laborum facere, eum dolores magnam cum sit cupiditate? Expedita,
+        ea sunt.
+      </p>
+
+      <div class="btnGroups">
+        <button type="button">Projects</button>
+        <button type="button">Contact</button>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="title">
+        <h2>Projects</h2>
+      </div>
+
+      <div class="row">
+        <div class="content">
+          <h2>Project Name</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus
+            accusantium quia exercitationem, neque provident aliquid, cupiditate
+            debitis nesciunt, totam illo repellat sequi esse. Non minus unde,
+            sint odit dignissimos quibusdam!
+          </p>
+          <button type="button">Read More</button>
+        </div>
+        <div class="image">
+          <img
+            src="https://cdn.pixabay.com/photo/2020/07/08/04/12/work-5382501_640.jpg"
+            alt=""
+          />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="image">
+          <img
+            src="https://cdn.pixabay.com/photo/2017/10/10/21/47/laptop-2838921_640.jpg"
+            alt=""
+          />
+        </div>
+        <div class="content">
+          <h2>Project Name</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus
+            accusantium quia exercitationem, neque provident aliquid, cupiditate
+            debitis nesciunt, totam illo repellat sequi esse. Non minus unde,
+            sint odit dignissimos quibusdam!
+          </p>
+          <button type="button">Read More</button>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="content">
+          <h2>Project Name</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus
+            accusantium quia exercitationem, neque provident aliquid, cupiditate
+            debitis nesciunt, totam illo repellat sequi esse. Non minus unde,
+            sint odit dignissimos quibusdam!
+          </p>
+          <button type="button">Read More</button>
+        </div>
+        <div class="image">
+          <img
+            src="https://cdn.pixabay.com/photo/2017/10/12/22/17/business-2846221_640.jpg"
+            alt=""
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="title">
+        <h2>Contact Us</h2>
+      </div>
+
+      <div class="container">
+        <form>
+          <input type="text" placeholder="Your Name" />
+          <input type="text" placeholder="Your Email" />
+          <textarea name="" placeholder="Message" rows="10" id=""></textarea>
+          <div class="btn">
+            <button type="button">Send</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <svg
+        preserveAspectRatio="none"
+        viewBox="0 0 377 105"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M114 41.7993C71.2 26.1993 20.1667 53.2993 0 68.7993V104.799H376.5V1.29931C316 -8.70069 267.5 41.7993 228.5 57.7993C189.5 73.7993 167.5 61.2993 114 41.7993Z"
+          fill="#FDC435"
+        />
+      </svg>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
